@@ -1,0 +1,203 @@
+{
+  "productos": [
+    {
+      "id": "2",
+      "nombre": "blusa",
+      "precio": 85000,
+      "stock": 60
+    },
+    {
+      "id": "3",
+      "nombre": "camisa",
+      "precio": 120000,
+      "stock": 20
+    },
+    {
+      "id": "Jl8bGWC2YlY",
+      "nombre": "playera",
+      "precio": 160000,
+      "stock": 15
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "nombre": "juan",
+      "edad": 29,
+      "correo": "juan@riwi.io"
+    },
+    {
+      "id": "2",
+      "nombre": "yicel",
+      "edad": 35,
+      "correo": "yicel@riwi.io"
+    },
+    {
+      "id": "3",
+      "nombre": "marlon",
+      "edad": 55,
+      "correo": "marlon@riwi.io"
+    }
+  ],
+  "companias": [
+    {
+      "id": "1",
+      "nombre": "marcascol",
+      "sector": "belleza",
+      "ciudad": "barranquilla"
+    },
+    {
+      "id": "2",
+      "nombre": "streetjeans",
+      "sector": "moda",
+      "ciudad": "medellin"
+    },
+    {
+      "id": "3",
+      "nombre": "camisbrand",
+      "sector": "moda",
+      "ciudad": "cali"
+    }
+  ],
+  "empleados": [
+    {
+      "id": "1",
+      "nombre": "pedrito",
+      "cargo": "vendedor",
+      "salario": 1800000
+    },
+    {
+      "id": "2",
+      "nombre": "carlota",
+      "cargo": "administradora",
+      "salario": 3500000
+    },
+    {
+      "id": "3",
+      "nombre": "jose",
+      "cargo": "talento humano",
+      "salario": 2500000
+    }
+  ],
+  "clientes": [
+    {
+      "id": "1",
+      "nombre": "karime",
+      "telefono": "3506859472",
+      "direccion": "Calle 10 #5-20"
+    },
+    {
+      "id": "2",
+      "nombre": "ricardo",
+      "telefono": "3468215698",
+      "direccion": "Carrera 7 #12-45"
+    },
+    {
+      "id": "3",
+      "nombre": "santiago",
+      "telefono": "3056247895",
+      "direccion": "Carrera 54 #20-5"
+    }
+  ],
+  "proveedores": [
+    {
+      "id": "1",
+      "nombre": "Distribuidora Andina",
+      "contacto": "andina@mail.com",
+      "ciudad": "medellin"
+    },
+    {
+      "id": "2",
+      "nombre": "Importaciones Sol",
+      "contacto": "sol@mail.com",
+      "ciudad": "lima"
+    },
+    {
+      "id": "3",
+      "nombre": "recursos el olaje",
+      "contacto": "recursos@mail.com",
+      "ciudad": "venezuela"
+    }
+  ],
+  "libros": [
+    {
+      "id": "1",
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "anio": 1967
+    },
+    {
+      "id": "2",
+      "titulo": "El Aleph",
+      "autor": "Jorge Luis Borges",
+      "anio": 1949
+    },
+    {
+      "id": "3",
+      "titulo": "El principito",
+      "autor": "Antoine de Saint-Exupéry",
+      "anio": 1943
+    }
+  ],
+  "cursos": [
+    {
+      "id": "1",
+      "nombre": "diseño basico",
+      "duracion": "40 horas",
+      "nivel": "basico"
+    },
+    {
+      "id": "2",
+      "nombre": "branding",
+      "duracion": "60 horas",
+      "nivel": "avanzado"
+    },
+    {
+      "id": "3",
+      "nombre": "lettering",
+      "duracion": "30 horas",
+      "nivel": "medio"
+    }
+  ],
+  "vehiculos": [
+    {
+      "id": "1",
+      "marca": "toyota",
+      "modelo": "corolla",
+      "placa": "ABC123"
+    },
+    {
+      "id": "2",
+      "marca": "mazda",
+      "modelo": "CX-5",
+      "placa": "XYZ789"
+    },
+    {
+      "id": "3",
+      "marca": "jeep",
+      "modelo": "4X4",
+      "placa": "DEF567"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "1",
+      "descripcion": "2 jeans",
+      "total": 300000,
+      "estado": "pendiente"
+    },
+    {
+      "id": "2",
+      "descripcion": "blusa",
+      "total": 85000,
+      "estado": "entregado"
+    },
+    {
+      "id": "3",
+      "descripcion": "5 camisetas",
+      "total": 600000,
+      "estado": "en despacho"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
